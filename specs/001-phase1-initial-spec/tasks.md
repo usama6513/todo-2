@@ -25,8 +25,8 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 **Purpose**: Project initialization and basic structure
 
-- [ ] T001 [P] Create the directory structure `src` and `tests`
-- [ ] T002 [P] Create empty files `src/models.py`, `src/services.py`, `src/cli.py`, `tests/test_models.py`, `tests/test_services.py`
+- [X] T001 [P] Create the directory structure `src` and `tests`
+- [X] T002 [P] Create empty files `src/models.py`, `src/services.py`, `src/cli.py`, `tests/test_models.py`, `tests/test_services.py`
 
 ---
 
@@ -34,8 +34,8 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 **Purpose**: Core data model that MUST be complete before ANY user story can be implemented.
 
-- [ ] T003 Define the `Task` class in `src/models.py` with `id`, `description`, and `completed` attributes.
-- [ ] T004 Write a unit test in `tests/test_models.py` to verify that a `Task` object can be created correctly.
+- [X] T003 Define the `Task` class in `src/models.py` with `id`, `description`, and `completed` attributes.
+- [X] T004 Write a unit test in `tests/test_models.py` to verify that a `Task` object can be created correctly.
 
 **Checkpoint**: Foundation ready - user story implementation can now begin.
 
@@ -49,12 +49,12 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 ### Implementation for User Story 1 & 2
 
-- [ ] T005 [US1] In `src/services.py`, create a `TaskService` class to manage tasks in an in-memory list.
-- [ ] T006 [US1] In `TaskService`, implement an `add_task` method that takes a description, creates a `Task` object, and adds it to the list. Implement ID generation (sequential, starting from 1).
-- [ ] T007 [US2] In `TaskService`, implement a `get_tasks` method that returns the list of all tasks.
-- [ ] T008 [P] [US1] Write a unit test in `tests/test_services.py` for the `add_task` method, checking that a task is added and an ID is assigned.
-- [ ] T009 [P] [US2] Write a unit test in `tests/test_services.py` for the `get_tasks` method.
-- [ ] T010 [US1, US2] In `src/cli.py`, implement the basic CLI loop and menu. Implement the functions to call `add_task` and `get_tasks` from the `TaskService` and display the results.
+- [X] T005 [US1] In `src/services.py`, create a `TaskService` class to manage tasks in an in-memory list.
+- [X] T006 [US1] In `TaskService`, implement an `add_task` method that takes a description, creates a `Task` object, and adds it to the list. Implement ID generation (sequential, starting from 1).
+- [X] T007 [US2] In `TaskService`, implement a `get_tasks` method that returns the list of all tasks.
+- [X] T008 [P] [US1] Write a unit test in `tests/test_services.py` for the `add_task` method, checking that a task is added and an ID is assigned.
+- [X] T009 [P] [US2] Write a unit test in `tests/test_services.py` for the `get_tasks` method.
+- [X] T010 [US1, US2] In `src/cli.py`, implement the basic CLI loop and menu. Implement the functions to call `add_task` and `get_tasks` from the `TaskService` and display the results.
 
 **Checkpoint**: At this point, adding and viewing tasks should be fully functional.
 
@@ -68,9 +68,9 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 ### Implementation for User Story 3
 
-- [ ] T011 [US3] In `TaskService` (`src/services.py`), implement an `update_task` method that finds a task by ID and updates its description.
-- [ ] T012 [P] [US3] Write a unit test in `tests/test_services.py` for the `update_task` method.
-- [ ] T013 [US3] In `src/cli.py`, add the "Update Task" option to the menu and implement the corresponding function to call the `update_task` method.
+- [X] T011 [US3] In `TaskService`, implement an `update_task` method that finds a task by ID and updates its description.
+- [X] T012 [P] [US3] Write a unit test in `tests/test_services.py` for the `update_task` method.
+- [X] T013 [US3] In `src/cli.py`, add the "Update Task" option and corresponding function to call the `update_task` method.
 
 **Checkpoint**: At this point, updating tasks should be fully functional.
 
@@ -84,9 +84,9 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 ### Implementation for User Story 4
 
-- [ ] T014 [US4] In `TaskService` (`src/services.py`), implement a `toggle_task_status` method that finds a task by ID and toggles its `completed` status.
-- [ ] T015 [P] [US4] Write a unit test in `tests/test_services.py` for the `toggle_task_status` method.
-- [ ] T016 [US4] In `src/cli.py`, add the "Mark Task Complete/Incomplete" option to the menu and implement the corresponding function to call the `toggle_task_status` method.
+- [X] T014 [US4] In `TaskService`, implement a `toggle_task_status` method that finds a task by ID and toggles its `completed` status.
+- [X] T015 [P] [US4] Write a unit test in `tests/test_services.py` for the `toggle_task_status` method.
+- [X] T016 [US4] In `src/cli.py`, add the "Mark Task Complete/Incomplete" option to the menu and implement the corresponding function to call the `toggle_task_status` method.
 
 **Checkpoint**: At this point, toggling task status should be fully functional.
 
@@ -100,9 +100,9 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 ### Implementation for User Story 5
 
-- [ ] T017 [US5] In `TaskService` (`src/services.py`), implement a `delete_task` method that removes a task from the list by its ID.
-- [ ] T018 [P] [US5] Write a unit test in `tests/test_services.py` for the `delete_task` method.
-- [ ] T019 [US5] In `src/cli.py`, add the "Delete Task" option to the menu and implement the corresponding function to call the `delete_task` method.
+- [X] T017 [US5] In `TaskService`, implement a `delete_task` method that removes a task from the list by its ID.
+- [X] T018 [P] [US5] Write a unit test in `tests/test_services.py` for the `delete_task` method.
+- [X] T019 [US5] In `src/cli.py`, add the "Delete Task" option and corresponding function to call the `delete_task` method.
 
 **Checkpoint**: All core CRUD operations are now implemented.
 
@@ -112,10 +112,10 @@ description: "Task list for implementing the Basic Todo Application (Phase I)"
 
 **Purpose**: Finalize the application by adding error handling and improving user experience.
 
-- [ ] T020 In `src/cli.py`, implement error handling for invalid user input from the menu (e.g., non-numeric choices, out-of-range choices).
-- [ ] T021 In `src/services.py`, add error handling for operations on non-existent task IDs (e.g., raise a `ValueError` or return `None`).
-- [ ] T022 In `src/cli.py`, implement user-friendly messages for all defined error cases (e.g., "Task not found", "Invalid input").
-- [ ] T023 In `src/cli.py`, add a clean exit option to the main menu loop.
+- [X] T020 In `src/cli.py`, implement error handling for invalid user input from the menu (e.g., non-numeric choices, out-of-range choices).
+- [X] T021 In `src/services.py`, add error handling for operations on non-existent task IDs (e.g., raise a `ValueError` or return `None`).
+- [X] T022 In `src/cli.py`, implement user-friendly messages for all defined error cases (e.g., "Task not found", "Invalid input").
+- [X] T023 In `src/cli.py`, add a clean exit option to the main menu loop.
 
 ---
 
