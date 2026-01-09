@@ -22,6 +22,8 @@ files:
  - tests/test_models.py
  - tests/test_services.py
  - specs/001-phase1-initial-spec/tasks.md
+ - src/__init__.py
+ - specs/001-phase1-initial-spec/quickstart.md
 tests:
  - tests/test_models.py
  - tests/test_services.py
@@ -59,8 +61,9 @@ Phase I implementation is complete. The "Evolution of Todo" application is a fun
 - The application includes models, services, and a CLI, adhering to the spec and plan.
 - It uses in-memory storage and handles errors gracefully.
 - All unit tests pass.
+- Fixed `ModuleNotFoundError` by adding `src/__init__.py` and updating `quickstart.md` with new run instructions (`python -m src.cli`).
 
-You can now run the application using `python src/cli.py`.
+You can now run the application using `python -m src.cli` from the project root.
 
 ## Outcome
 

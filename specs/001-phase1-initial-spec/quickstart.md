@@ -13,11 +13,11 @@ This document provides instructions on how to run the Phase I "Evolution of Todo
 
 ## Running the Application
 
-1.  Navigate to the `src` directory.
-2.  Run the main CLI script:
+1.  Navigate to the project root directory (`D:\gem-hack2`).
+2.  Run the application as a Python module:
 
     ```bash
-    python cli.py
+    python -m src.cli
     ```
 
 3.  The application will start and display a menu of options.
