@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **I. Spec-Driven Development**: Does this plan originate from an approved `spec.md`?
+- [ ] **II. Agent Behavior Rules**: Does the proposed work adhere to the agent rules (no manual coding, no feature invention)?
+- [ ] **III. Phase Governance**: Does this plan respect the defined scope for the current phase?
+- [ ] **IV. Technology Constraints**: Does the proposed tech stack align with the constitution?
+- [ ] **V. Quality Principles**: Does the architecture support the principles of Clean Architecture, statelessness, and separation of concerns?
 
 ## Project Structure
 

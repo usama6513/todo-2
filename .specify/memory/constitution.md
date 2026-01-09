@@ -1,55 +1,66 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+
+- Version change: (none) -> 1.0.0
+- List of modified principles:
+    - `[PRINCIPLE_1_NAME]` -> "I. Spec-Driven Development"
+    - `[PRINCIPLE_2_NAME]` -> "II. Agent Behavior Rules"
+    - `[PRINCIPLE_3_NAME]` -> "III. Phase Governance"
+    - `[PRINCIPLE_4_NAME]` -> "IV. Technology Constraints"
+    - `[PRINCIPLE_5_NAME]` -> "V. Quality Principles"
+- Added sections:
+    - "Development Workflow"
+    - "Compliance"
+- Removed sections:
+    - `[PRINCIPLE_6_NAME]`
+- Templates requiring updates:
+    - ✅ .specify/memory/constitution.md
+    - ✅ .specify/templates/plan-template.md
+- Follow-up TODOs: None.
+-->
+# Evolution of Todo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development
+Spec-Driven Development is mandatory. No agent may write code without approved specs and tasks. All work must follow the hierarchy: Constitution -> Specs -> Plan -> Tasks -> Implement.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Agent Behavior Rules
+Agents are bound by the following rules: No manual coding by humans. No feature invention outside of the approved specification. No deviation from approved specifications. Refinement must occur at the spec level, not the code level.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Phase Governance
+Each development phase is strictly scoped by its corresponding specification. Features or functionalities designated for future phases must never be implemented in earlier phases. Architectural evolution is permissible only through updated specifications and architectural plans.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Technology Constraints
+The project will adhere to the following technology stack: 
+- Backend: Python with FastAPI and SQLModel. 
+- Database: Neon DB. 
+- Frontend (in later phases): Next.js. 
+- Agent Framework: OpenAI Agents SDK, MCP. 
+- Infrastructure (in later phases): Docker, Kubernetes, Kafka, Dapr.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Quality Principles
+The following principles guide all development: 
+- Adherence to Clean Architecture. 
+- Services should be stateless where required to ensure scalability and resilience. 
+- Enforce a clear separation of concerns between different parts of the application. 
+- All development must be cloud-native ready.
 
-### [PRINCIPLE_6_NAME]
+## Development Workflow
 
+All development activities must strictly follow the Spec-Driven Development (SDD) process. The workflow is sequential and enforced: 
+1. **Constitution**: The project is governed by this document. 
+2. **Specification**: A detailed feature specification (`spec.md`) must be created and approved. 
+3. **Plan**: An architectural plan (`plan.md`) must be derived from the spec. 
+4. **Tasks**: Actionable, testable tasks (`tasks.md`) are created from the plan. 
+5. **Implementation**: Agents implement code only after the preceding artifacts are approved.
 
-[PRINCIPLE__DESCRIPTION]
+## Compliance
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Compliance with this constitution is mandatory. All code reviews and automated checks must validate adherence to its principles. Any deviation requires a formal amendment to this document.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution is the supreme governing document for the 'Evolution of Todo' project and supersedes all other practices or conventions. Amendments require a formal proposal, review, and approval process. A migration plan must be provided for any changes affecting existing architecture or processes.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-09 | **Last Amended**: 2026-01-09
