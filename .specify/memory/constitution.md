@@ -1,21 +1,15 @@
 <!--
 Sync Impact Report:
 
-- Version change: (none) -> 1.0.0
+- Version change: 1.0.0 -> 1.1.0
 - List of modified principles:
-    - `[PRINCIPLE_1_NAME]` -> "I. Spec-Driven Development"
-    - `[PRINCIPLE_2_NAME]` -> "II. Agent Behavior Rules"
-    - `[PRINCIPLE_3_NAME]` -> "III. Phase Governance"
-    - `[PRINCIPLE_4_NAME]` -> "IV. Technology Constraints"
-    - `[PRINCIPLE_5_NAME]` -> "V. Quality Principles"
-- Added sections:
-    - "Development Workflow"
-    - "Compliance"
-- Removed sections:
-    - `[PRINCIPLE_6_NAME]`
+    - "IV. Technology Constraints"
+- Added sections: None
+- Removed sections: None
 - Templates requiring updates:
     - ✅ .specify/memory/constitution.md
-    - ✅ .specify/templates/plan-template.md
+    - ⚠ .specify/templates/plan-template.md (Needs check for tech stack references)
+    - ⚠ .specify/templates/spec-template.md (Needs check for tech stack references)
 - Follow-up TODOs: None.
 -->
 # Evolution of Todo Constitution
@@ -32,12 +26,26 @@ Agents are bound by the following rules: No manual coding by humans. No feature 
 Each development phase is strictly scoped by its corresponding specification. Features or functionalities designated for future phases must never be implemented in earlier phases. Architectural evolution is permissible only through updated specifications and architectural plans.
 
 ### IV. Technology Constraints
-The project will adhere to the following technology stack: 
-- Backend: Python with FastAPI and SQLModel. 
-- Database: Neon DB. 
-- Frontend (in later phases): Next.js. 
-- Agent Framework: OpenAI Agents SDK, MCP. 
-- Infrastructure (in later phases): Docker, Kubernetes, Kafka, Dapr.
+The project's technology stack is strictly governed by the current development phase. No technologies from a future phase may be used in a current phase.
+
+**Phase I: Console Application**
+- **Scope:** In-memory console application.
+- **Technology:** Standard Python libraries only.
+- **Rules:** No external databases, APIs, or web frontends.
+
+**Phase II: Full-Stack Web Application**
+- **Scope:** Introduce a web-based user interface and persistent storage.
+- **Backend:** Python REST API.
+- **Database:** Neon Serverless PostgreSQL.
+- **ORM/Data Layer:** SQLModel or equivalent.
+- **Frontend:** Next.js (React, TypeScript).
+- **Authentication:** Better Auth (signup/signin).
+- **Architecture:** Full-stack web application.
+
+**Phase III and Later: Advanced Infrastructure**
+- **Scope:** Advanced cloud infrastructure, agents, AI, and orchestration.
+-- **Technology:** To be defined in a future amendment.
+- **Rules:** No AI or agent frameworks are permitted until this phase.
 
 ### V. Quality Principles
 The following principles guide all development: 
@@ -63,4 +71,4 @@ Compliance with this constitution is mandatory. All code reviews and automated c
 
 This Constitution is the supreme governing document for the 'Evolution of Todo' project and supersedes all other practices or conventions. Amendments require a formal proposal, review, and approval process. A migration plan must be provided for any changes affecting existing architecture or processes.
 
-**Version**: 1.0.0 | **Ratified**: 2026-01-09 | **Last Amended**: 2026-01-09
+**Version**: 1.1.0 | **Ratified**: 2026-01-09 | **Last Amended**: 2026-01-10
